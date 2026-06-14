@@ -62,7 +62,7 @@ design-process-kit/
 
 ## 라이선스
 
-[CC BY 4.0](LICENSE) — 자유롭게 쓰고 고치되 출처를 밝힌다.
+[MIT](LICENSE) — 자유롭게 쓰고 고칠 수 있다.
 
 ## 출처
 
